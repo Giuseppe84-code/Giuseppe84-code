@@ -1,38 +1,57 @@
-### Freelance developer — real-time geospatial dashboards
+# Giuseppe84-code
 
-I build browser-based OSINT, maritime, and situational-awareness command centers for newsroom, security, and operations teams. Client-only, installable as a PWA, no backend to pay for.
+> Building real-time dashboards that turn complex live data into decisions —
+> geospatial intelligence, security OSINT, supply chain analytics.
 
----
-
-#### Featured work
-
-**[WorldView — OSINT Command Center](https://github.com/Giuseppe84-code/Worldview-project)**
-A multi-feed orthographic globe aggregating live ADS-B flights, AIS vessels, satellite TLEs, USGS seismic, and GPS-jamming zones. ~84 kB gzipped, 500+ markers at 60 fps on mobile, $0 infra.
-
-→ [Live demo](https://giuseppe84-code.github.io/Worldview-project/)
-→ [Consulting pitch](https://giuseppe84-code.github.io/Worldview-project/landing.html)
+I design data-driven tools that make complex, real-world information
+actionable. Each project tackles a different domain, but the discipline
+is the same: take live, messy data and make it legible and useful.
 
 ---
 
-#### What I build for clients
+## Projects
 
-- **Maritime security** — vessel tracking, flag filters, port-arrival alerts
-- **Newsroom OSINT** — incident-replay dashboards for investigative desks
-- **Corporate SOC** — real-time duty-of-care dashboards for staff in high-risk regions
-- **Fleet tracking** — white-label builds ingesting your own telemetry
+### 🌍 Worldview
+Real-time situational-awareness globe aggregating live flights, vessels,
+satellites, earthquakes and GPS-jamming zones from public feeds.
 
-Fixed-price engagements, 2-4 week turnaround, source code delivered.
+**Production release v1.0** — cold load <2 s · 500+ concurrent markers at 60 fps · zero infrastructure cost
 
----
+`React` `D3.js` `Canvas 2D` `WebSocket` `GitHub Pages`
 
-#### Stack
-
-React 18 · Vite · D3.js · Canvas 2D · WebSocket · Service Worker · GitHub Actions
+🔗 [Repository](https://github.com/Giuseppe84-code/Worldview-project)
 
 ---
 
-#### Contact
+### 🔍 AI OSINT Security Hub
+Defensive intelligence platform for SOC teams and threat analysts.
+Collection, correlation, case management, report approval workflows
+and persistent data layers.
 
-Open an issue on [WorldView](https://github.com/Giuseppe84-code/Worldview-project/issues/new) or [see the consulting pitch](https://giuseppe84-code.github.io/Worldview-project/landing.html).
+`Next.js` `FastAPI` `SQLAlchemy` `PostgreSQL` `Docker` `TypeScript`
 
-*Available for new projects.*
+🔗 [Repository](https://github.com/Giuseppe84-code/ai-osint-security-hub)
+
+---
+
+### 📦 Logistics Control Tower
+Supply chain KPI dashboard simulating a distribution centre.
+OTIF, fill rate, inventory turnover and order cycle time on a fully
+relational data schema — with configurable alerts and a what-if
+scenario simulator.
+
+`React` `TypeScript` `Dexie` `Recharts` `Vite`
+
+🔗 [Repository](https://github.com/Giuseppe84-code/logistics-control-tower) · 
+🔗 [Live demo](https://logistics-control-tower-mu.vercel.app)
+
+---
+
+## Stack
+
+| Area | Tools |
+|------|-------|
+| Frontend | React · Next.js · TypeScript · D3.js · Tailwind CSS · Vite |
+| Backend | FastAPI · SQLAlchemy · Python |
+| Data / DB | PostgreSQL · SQLite · Dexie (IndexedDB) |
+| Infra | Docker · GitHub Actions · GitHub Pages · Vercel |
